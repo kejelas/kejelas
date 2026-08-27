@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi there, I'm Adonias Demeke
 
-<!--
-**kejelas/kejelas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* Natural Science Freshman student at Addis Ababa University.
+* Passionate about building automated systems, backend architecture, and building profitable businesses on Telegram.
+* Manager of a small digital business via **@kejelaexpress**, focusing on practical product execution, system logic, and modern AI-assisted engineering workflows.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects
+* **[@ejellabot](https://github.com/kejelas/ejellabot-architecture)**: An automated Telegram digital service platform designed to handle user verification, service delivery, and transaction flows in Ethiopia and Internationally.
+
+---
+**Reach me on Telegram:** @UNSELD
