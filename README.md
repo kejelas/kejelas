@@ -1,6 +1,6 @@
 ### Hi there, I'm Adonias Demeke
 
-* Natural Science Freshman student at Addis Ababa University.
+* Natural Science Second year Computer Science student at Addis Ababa University.
 * Passionate about building automated systems, backend architecture, and building profitable businesses on Telegram.
 * Manager of a small digital business via **@kejelaexpress**, focusing on practical product execution, system logic, and modern AI-assisted engineering workflows.
 
