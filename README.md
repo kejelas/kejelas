@@ -2,6 +2,12 @@
 
 Second-year Computer Science student at Addis Ababa University, Ethiopia. I build and run live products on Telegram — not demos. My main work is **Kejela Express**, a digital-services business with a 900+ member community, and **KEJELA AI**, an AI assistant powered by the Grok API that answers my customers and users every day.
 
+> **Keywords:** Grok API · xAI · Telegram Bot API · Python · LLM application · streaming · usage tracking · MongoDB · Render · production AI assistant
+>
+> **Live metrics (Dec 2026):** 900+ community members · 100+ orders processed · 2 live bots (@kejelaAI, @ejellabot) · website/Mini App at kejela.tech · primary AI provider: **Grok API** — free weekly usage keeps running out, which is my main constraint.
+>
+> **Start here:** [KEJELA AI showcase repo](https://github.com/kejelas/kejela-ai-grok-telegram-bot) · [@ejellabot architecture](https://github.com/kejelas/ejellabot-architecture)
+
 - 🌍 Addis Ababa, Ethiopia
 - 💬 Telegram: [@UNSELD](https://t.me/UNSELD)
 - 🏪 Business: [@kejelaexperess](https://t.me/kejelaexperess) · [kejela.tech](https://www.kejela.tech)
